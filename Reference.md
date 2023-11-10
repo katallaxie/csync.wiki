@@ -1,4 +1,4 @@
-## CLI
+# CLI
 
 `csync` has the following command line syntax:
 
@@ -30,9 +30,9 @@ Default is executing a `backup` from the local machine to the cloud.
 | | `--root` | `bool` | `false` | Run as `root` |
 | `-p` | `--plugin` | `string` | Path to a plugin as storage provider. |
 
-## Schema
+# Schema
 
-### Example
+## Example
 
 ```yaml
 version: 1
@@ -40,7 +40,7 @@ provider:
   name: icloud
 ```
 
-### General
+## General
 
 | Attribute | Type | Default | Description |
 | - | - | - | - |
@@ -50,7 +50,7 @@ provider:
 | `includes` | `[]string` | | Overwrites any files listes in `apps` to include. |
 | `excludes` | `[]string` | | Overwrites any files listes in `apps` to exclude. |
 
-### Provider
+## Provider
 
 | Attribute | Type | Default | Description |
 | - | - | - | - |
@@ -58,7 +58,7 @@ provider:
 | `path` | `string` | | Path to the provider folder. Only with `files` provider |
 | `directory` | `string` | `csync` | The directory in the provider to locate the syncing files. |
 
-### Apps
+## Apps
 
 | Attribute | Type | Default | Description |
 | - | - | - | - |
