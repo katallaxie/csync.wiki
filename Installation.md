@@ -1,8 +1,8 @@
 `csync` can be installed via various methods. 
 
-## Package Managers
+# Package Managers
 
-### Homebrew
+## Homebrew
 
 If you are using macOS or Linux and already have [Homebrew](https://brew.sh/) installed, getting `csync` is super easy.
 
